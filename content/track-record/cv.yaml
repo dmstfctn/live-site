@@ -3,36 +3,6 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
-  date: 27.11
-  title: "Friday Late: (Im)Possible Bodies"
-  situation: V&A
-  location: London
-  url: https://www.vam.ac.uk/event/yWXAeEABrlQ/friday-late-november-2026
-  image: 
-  related: Big things coming
-  hideon: mobile
-
-- now: now
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
-  type: live
-  date: 27.11
-  title: Friday Late
-  situation: V&A
-  location: London
-  url: https://www.vam.ac.uk/event/yWXAeEABrlQ/friday-late-november-2026
-  image: 
-  related: Big things coming
-  hideon: desktop
-
-- now: now
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
   type: group show
   date: 7.11
   title: SHADOW WORK
@@ -78,6 +48,36 @@
   longdescription: 
   priority: 0
   year: 2026
+  type: live
+  date: 27.11
+  title: "Friday Late: (Im)Possible Bodies"
+  situation: V&A
+  location: London
+  url: https://www.vam.ac.uk/event/yWXAeEABrlQ/friday-late-november-2026
+  image: 
+  related: Big things coming
+  hideon: mobile
+
+- now: now
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
+  type: live
+  date: 27.11
+  title: Friday Late
+  situation: V&A
+  location: London
+  url: https://www.vam.ac.uk/event/yWXAeEABrlQ/friday-late-november-2026
+  image: 
+  related: Big things coming
+  hideon: desktop
+
+- now: now
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
   type: screening
   date: 16.2
   title: Big things coming (human in the loop)
@@ -99,21 +99,6 @@
   situation: IBRAAZ
   location: London
   url: https://ibraaz.org/whats-on/mock-trial-as-method
-  image: 
-  related: Trial Trial
-  hideon: 
-
-- now: now
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
-  type: workshop
-  date: 26.11
-  title: ARMS INDUSTRY WIKITHON
-  situation: SOMERSET HOUSE
-  location: 
-  url: https://luma.com/ywbyntgz
   image: 
   related: Trial Trial
   hideon: 
@@ -386,6 +371,21 @@
   url: https://ra.co/events/2512623
   image: 
   related: Big things coming
+  hideon: 
+
+- now: now
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
+  type: workshop
+  date: 26.11
+  title: ARMS INDUSTRY WIKITHON
+  situation: SOMERSET HOUSE
+  location: 
+  url: https://n-space-shs.github.io/arms-industry-wikithon/
+  image: 
+  related: Trial Trial
   hideon: 
 
 - now: false
