@@ -48,7 +48,7 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
+  type: performance
   date: 27.11
   title: "Friday Late: (Im)Possible Bodies"
   situation: V&A
@@ -63,7 +63,7 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
+  type: performance
   date: 27.11
   title: Friday Late
   situation: V&A
@@ -213,36 +213,6 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
-  date: 18.10
-  title: 3 Evenings
-  situation: SOMERSET HOUSE
-  location: London
-  url: https://www.somersethouse.org.uk/whats-on/3-evenings-sunday
-  image: 
-  related: Big things coming
-  hideon: 
-
-- now: false
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
-  type: live
-  date: 19.10
-  title: "WALUIGI's PURGATORY"
-  situation: PATCHLAB
-  location: Krakow
-  url: https://en.patchlab.pl/program/avnight2/
-  image: 
-  related: Waluigi's Purgatory
-  hideon: 
-
-- now: false
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
   type: solo show
   date: 2.7
   title: Big things coming
@@ -333,7 +303,7 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
+  type: performance
   date: 24.4
   title: Trial Trial
   situation: SOMERSET HOUSE
@@ -348,7 +318,37 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: live
+  type: performance
+  date: 18.10
+  title: 3 Evenings
+  situation: SOMERSET HOUSE
+  location: London
+  url: https://www.somersethouse.org.uk/whats-on/3-evenings-sunday
+  image: 
+  related: Big things coming
+  hideon: 
+
+- now: false
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
+  type: performance
+  date: 19.10
+  title: "WALUIGI's PURGATORY"
+  situation: PATCHLAB
+  location: Krakow
+  url: https://en.patchlab.pl/program/avnight2/
+  image: 
+  related: Waluigi's Purgatory
+  hideon: 
+
+- now: false
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
+  type: performance
   date: 23.6
   title: WALUIGI's PURGATORY
   situation: UCL EAST CINEMA
@@ -359,21 +359,6 @@
   hideon: 
 
 - now: false
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
-  type: screening
-  date: 5.9
-  title: "ACT 2: London"
-  situation: ORMSIDE PROJECTS
-  location: London
-  url: https://ra.co/events/2512623
-  image: 
-  related: Big things coming
-  hideon: 
-
-- now: now
   description: 
   longdescription: 
   priority: 0
@@ -393,6 +378,36 @@
   longdescription: 
   priority: 0
   year: 2026
+  type: screening
+  date: 5.9
+  title: "ACT 2: London"
+  situation: ORMSIDE PROJECTS
+  location: London
+  url: https://ra.co/events/2512623
+  image: 
+  related: Big things coming
+  hideon: 
+
+- now: false
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
+  type: screening
+  date: 16.5
+  title: Open Secret
+  situation: FITZROY
+  location: Berlin
+  url: 
+  image: 
+  related: Grokh Tung Tung
+  hideon: 
+
+- now: false
+  description: 
+  longdescription: 
+  priority: 0
+  year: 2026
   type: talk
   date: 16.2
   title: "LAF Lecture Series: dmstfctn"
@@ -403,36 +418,6 @@
   related: Big things coming
   hideon: 
 
-#- now: false
-#  description: 
-#  longdescription: 
-#  priority: 0
-#  year: 2026
-#  type: workshop
-#  date: 16.2
-#  title: ARMS INDUSTRY WIKITHON
-#  situation: NEWSPEAK HOUSE
-#  location: London
-#  url: https://n-space-shs.github.io/arms-industry-wikithon/
-#  image: 
-#  related: Trial Trial
-#  hideon: mobile
-#
-#- now: false
-#  description: 
-#  longdescription: 
-#  priority: 0
-#  year: 2026
-#  type: workshop
-#  date: 16.2
-#  title: ARMS INDUSTRY WIKITHON
-#  situation: NEWSPEAK HOUSE
-#  location: 
-#  url: https://n-space-shs.github.io/arms-industry-wikithon/
-#  image: 
-#  related: Trial Trial
-#  hideon: desktop
-#
 - now: false
   description: 
   longdescription: 
@@ -473,21 +458,6 @@
   longdescription: 
   priority: 0
   year: 2026
-  type: screening
-  date: 16.5
-  title: Open Secret
-  situation: FITZROY
-  location: Berlin
-  url: 
-  image: 
-  related: Grokh Tung Tung
-  hideon: 
-
-- now: false
-  description: 
-  longdescription: 
-  priority: 0
-  year: 2026
   type: news
   date: 16.2
   title: Postgenerative Language Games
@@ -497,21 +467,6 @@
   image: 
   related: Fango 1000
   hideon: 
-#
-#- now: false
-#  description: 
-#  longdescription: 
-#  priority: 0
-#  year: 2026
-#  type: news
-#  date: 1.2
-#  title: 100 Art Games 100 Artists
-#  situation: SIDE QUEST
-#  location: 
-#  url: https://sidequestosp.substack.com/p/gather-quest-100-art-games-100-artists
-#  image: 
-#  related: Fango 1000
-#  hideon: mobile
 
 - now: false
   description: 
@@ -700,7 +655,7 @@
   longdescription: 
   priority: 0
   year: 2025
-  type: live
+  type: performance
   date: 13.11
   title: NEXT LEVEL
   situation: AKADEMIE FUR THEATER
@@ -879,7 +834,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 14.3
   title: "Futur.Shock"
   situation: FOLD
@@ -893,7 +848,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 8.2
   title: "Waluigi's Purgatory"
   situation: "SERPENTINE<sup>×</sup>HQI"
@@ -907,7 +862,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 13.10
   title: ROMA EUROPA FESTIVAL
   situation: MATTATOIO
@@ -921,7 +876,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 11.10
   title: ROBOT FESTIVAL
   situation: SAN BARBAZIANO
@@ -935,7 +890,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 14.6
   title: CRYPTIDS with Günseli Yalcinkaya
   situation: SONAR+D
@@ -950,7 +905,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 1.11
   title: "GOD MODE (ep. 1)"
   situation: SYSTEM
@@ -964,7 +919,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 14.3
   title: "INDEX Biennial"
   situation: GNRATION
@@ -978,7 +933,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 8.11
   title: "Waluigi's Purgatory"
   situation: MEET
@@ -992,7 +947,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 27.9
   title: SMART LIFE FESTIVAL
   situation: TEATRO S. CARLO
@@ -1006,7 +961,7 @@
   longdescription: #
   priority: 0
   year: 2024
-  type: live AV
+  type: performance
   date: 1.11
   title: "GOD MODE (ep. 1)"
   situation: MUDAERUK
@@ -1240,7 +1195,7 @@
   longdescription: #
   priority: 0
   year: 2023
-  type: live AV
+  type: performance
   date: 10.28
   title: "Semibreve"
   situation: THEATRO CIRCO
@@ -1440,7 +1395,7 @@
 - now: false
   priority: 0
   year: 2022
-  type: live AV
+  type: performance
   date: 
   title: "GOD MODE (ep. 1)"
   situation: SERPENTINE
@@ -1452,7 +1407,7 @@
 - now: false
   priority: 0 
   year: 2022
-  type: live AV
+  type: performance
   date: 
   title: IMPAKT FESTIVAL
   situation: HET HUIS
@@ -1464,7 +1419,7 @@
 - now: false
   priority: 0
   year: 2022
-  type: live AV
+  type: performance
   date: 
   title: UNSOUND BUBBLES
   situation: Kraków 
@@ -1476,7 +1431,7 @@
 - now: false
   priority: 0
   year: 2022
-  type: live AV
+  type: performance
   date: 
   title: "GOD MODE (ep. 1)"
   situation: HQI
@@ -1502,7 +1457,7 @@
 #- now: false
 #  priority: 0
 #  year: 2022
-#  type: live AV
+#  type: performance
 #  date: 
 #  title: CPC
 #  situation: CENTRE FOR POSTDIGITAL CULTURE
@@ -1623,7 +1578,7 @@
 - now: false
   priority: 0
   year: 2020
-  type: live AV
+  type: performance
   date: 
   title: "CTM <sup>×</sup> TRANSMEDIALE"
   situation: BERGHAIN
@@ -1636,7 +1591,7 @@
 - now: false
   priority: 0
   year: 2020
-  type: solo
+  type: solo show
   date: 
   title: OFFSHORE MATTERS
   situation: AKSIOMA
@@ -1723,7 +1678,7 @@
 - now: false
   priority: 0
   year: 2019
-  type: live AV
+  type: performance
   date: 
   title: DESIGNING TIME
   situation: DESIGN MUSEUM
@@ -1735,7 +1690,7 @@
 - now: false
   priority: 0
   year: 2019
-  type: solo
+  type: solo show
   date: 
   title: NETWORK ENSEMBLE
   situation: GLUQBAR
@@ -1871,7 +1826,7 @@
 - now: false
   priority: 0
   year: 2018
-  type: live AV
+  type: performance
   date: 
   title: transmediale face value
   situation: HKW
@@ -1885,7 +1840,7 @@
 - now: false
   priority: 0
   year: 2018
-  type: live AV
+  type: performance
   date: 
   title: Borderline Festival
   situation: ONASSIS
@@ -1899,7 +1854,7 @@
   longdescription: #'"Approach from West India Quay, see what corpses sprouted on the Isle of Dead"'
   priority: 0
   year: 2018
-  type: live AV
+  type: performance
   date: 
   title: Borderline Festival
   situation: ONASSIS STEGI
@@ -1912,7 +1867,7 @@
 - now: false
   priority: 0
   year: 2018
-  type: live AV
+  type: performance
   date: 
   title: Radical Networks
   situation: SPEKTRUM
