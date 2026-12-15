@@ -7,7 +7,7 @@ DEMONS<span class="dc-hide-on-large"><br>2018</span>
 AV performance
 22 minutes
 
-Performed: Spektrum (Berlin)<span class="dc-hide-on-large"><br><br></span>
+Performed: Spektrum, Berlin.<span class="dc-hide-on-large"><br><br></span>
 
 DEMONS is an audiovisual reenactment of the October 19, 1987 stock market crash known as Black Monday, the first in which algorithmic trading was implicated. Performed on the 31<sup>st</sup> anniversary of the crash at Spektrum in Berlin, the piece explores confirmation bias in algorithmic trading, translating historic data from the day's trading at the New York Stock Exchange into sound, alongside a live video feed transmitted from Wall Street to Berlin via phone.
 

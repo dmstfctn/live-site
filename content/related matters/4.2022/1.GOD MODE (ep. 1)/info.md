@@ -5,16 +5,14 @@ description: Ahhh.......Another rendered supermarket...?
 ---
 
 GOD MODE (ep. 1)<span class="dc-hide-on-large"><br>2022</span>
-Interactive performance or standalone screening
-Full HD display, gaming PC, internet connection
+Single‑channel, live interactive simulation (performed or screened)
 25 minutes
 
 Music: Hero Image
 
-Performed: Serpentine (London), WSA (NYC), HQI (London), System (Shanghai), Semibreve (Braga), Unsound (Krakow), Impakt (Utrecht)<span class="dc-hide-on-large"><br><br></span>
+Performed and screened: Serpentine, London. WSA, New York City. HQI, London. System, Shanghai. Semibreve, Braga. Unsound, Krakow. Impakt, Utrecht.<span class="dc-hide-on-large"><br><br></span>
 
-GOD MODE (ep. 1) explores anomalies in the training of AI with synthetic datasets. The work is performed or screened, and consists in a live interactive simulation identical to ones used by Amazon to train computer vision systems for their cashierless stores. An AI agent is endlessly training in the simulation while delivering a fictional monologue on the impossibility of its task ‑ until it finds a bug to complete its training, learning nothing about the world but discovering something about itself.
+GOD MODE (ep. 1) explores the use of simulation and anomalies in artificial intelligence training. The work is performed or screened, and consists of a live interactive simulation of a supermarket, a replica of those used to train AI to navigate 3D environments and recognise items on shelves for use in cashierless stores, like Amazon Fresh. In GOD MODE (ep. 1), an AI agent is endlessly training in the simulation while delivering a fictional monologue on the difficulty of its task ‑ until it finds a bug to exploit in order to complete its training, learning little about the world but discovering something about itself.
 
-The agent is animated through facial motion capture and voice modulation, and audiences help it train and escape by modifying the environment through their phone ‑ a technique that is normally automated in synthetic data simulations. GOD MODE (ep. 1) is the first episode in dmstfctn's GOD MODE trilogy about AI anomalies, followed by <a href="https://dmstfctn.net/related-matters/waluigi-s-purgatory/" target="_blank">Waluigi's Purgatory.</a>
-
-The work is supported by The Alan Turing Institute and Serpentine Arts Technologies.
+The simulation is rendered in real time, with facial motion capture and voice modulation performed by the artist to animate the agent on screen. Audiences participate through their phones, helping the agent to train and escape by modifying the environment in real time ‑ a technique normally automated in synthetic data simulations.
+GOD MODE (ep. 1) is the first episode in dmstfctn's GOD MODE trilogy, followed by Waluigi's Purgatory (2024) and Big things coming (2026). The work is supported by The Alan Turing Institute and Serpentine Arts Technologies.

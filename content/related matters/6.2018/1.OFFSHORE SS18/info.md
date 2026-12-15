@@ -11,6 +11,9 @@ Swimsuit, Slinky Matt Lycra
 Trunks, Lycra Soft Sheen
 E‑shop
 
-Exhibited: HKW (Berlin), Luma (Arles), Arter (Istanbul), C-MINE (Genk), Z33 (Hasselt)<span class="dc-hide-on-large"><br><br></span>
+Exhibited: HKW, Berlin. Luma, Arles. Arter, Istanbul. C-MINE, Genk. Z33, Hasselt.
 
-OFFSHORE SS18 was a limited edition beachwear collection sold through an offshore corporate structure set up by the artists. Each purchase through an <a href="http://shop.dmstfctn.net/" target="_blank">online shop</a> activated a functional tax avoidance scheme, moving revenue through a set of offshre companies to avoid taxation. Details of the movement are printed on the apparel as diagrams. The tax saved were distributed to members of the public who had invested in the structure during a <a href="https://youtu.be/4ef4IypFNns" target="_blank">performance</a> at transmediale festival 2018, in Berlin.<br>
+OFFSHORE SS18 was a limited edition beachwear collection sold through an offshore corporate structure set up by the artists through their project Offshore Investigation Vehicle (2017-18). Each purchase through an <a href="http://shop.dmstfctn.net/" target="_blank">online shop</a> activated a functional tax avoidance scheme, moving revenue through a set of companies to avoid taxation. The apparel’s visual motifs explore the steps required to secretly redirect the profit from its sale.
+
+Purchasing beachwear initiates this movement of money, activating the Offshore Investigation Vehicle to make use of its tactics: proxies and puppet directors, omissions, and corrupt or incomplete information. The tax savings were distributed to members of the public who had invested in the structure during a <a href="https://youtu.be/4ef4IypFNns" target="_blank">one‑off performance</a> at transmediale festival 2018, in Berlin.
+(Text: transmediale)

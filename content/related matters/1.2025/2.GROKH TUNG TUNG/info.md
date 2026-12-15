@@ -10,6 +10,6 @@ Grokh Tung Tung<span class="dc-hide-on-large"><br>2025</span>
 
 Exhibited: Edinburgh Art Festival<span class="dc-hide-on-large"><br><br></span>
 
-Two machine learning agents tell each other jokes about real world examples of cheating AIs. They speak in an imitational language inspired by 16<sup>th</sup> century Grammelot and composed entirely of the mistaken outputs of a text to speech AI model.
+Two characters embodying AI systems tell short stories drawing from real world examples of anomalous AI behaviours, including trickster tall tales and meandering jokes about 'reward hacking'. They speak in an imitational language inspired by 16<sup>th</sup> century Grammelot and composed entirely of the abnormal outputs of a text to speech AI model generated through ambiguous prompting techniques discovered by the artists.
 
-Generated in response to ambiguous prompting techniques developed by the artists, the language includes hallucinations, screams, laughter, musical snippets, and hesitations.
+Through silhouetted characters and a language that includes hallucinations, screams, laughter, musical snippets, and hesitations, Grokh Tung Tung explores instances of unproductive misalignment - errors, shortcuts, and glitches - as a form of AI‑native behaviour. 

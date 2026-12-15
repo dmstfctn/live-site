@@ -12,7 +12,7 @@ Music: Hero Image
 Additional writing: Mina Amiri Kalvoey
 Solidity development: Paul Seidler
 
-Exhibited: Etopia (Zaragoza), Koelhuis (Eindhoven)
+Exhibited: Etopia, Zaragoza. Koelhuis, Eindhoven.
 <span class="dc-hide-on-large"><br></span>
 
 Fango 1000 is an onchain text game where players compete to tell stories about AI from the past. The game is set in the fictional medieval village of Fango, where a trove containing a thousand chronicles has suddenly appeared inside a monastery, each describing the training of a mysterious 'machine intelligence' from the future. Players join one of three factions with conflicting worldviews and compete to tell stories about what secret the machine may hold.

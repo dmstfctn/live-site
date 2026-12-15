@@ -7,9 +7,9 @@ INTERFACE CHAOS<span class="dc-hide-on-large"><br>2019</span>
 Full HD video
 27 minutes
 <span class="dc-hide-on-large"><br>Music: SKY H1<br></span>
-Screened: Cafe OTO (London), Trust (Berlin), BBC Television Centre (London), Forum Stadtpark (Graz), Evening Class (London), London Design Festival, Porto Design Biennale
+Screened: Cafe OTO, London. Trust, Berlin. BBC Television Centre, London. Forum Stadtpark, Graz. Evening Class, London. London Design Festival, London. Porto Design Biennale, Porto.
 
-<span class="dc-hide-on-small">Written and directed by: dmstfctn
+<span class="dc-hide-on-small">Written, edited and directed by: dmstfctn
 Music: SKY H1
 Cast: Kinda Gozo
 Voice actors: Gabriel Cautain, Tara D'Arquian
