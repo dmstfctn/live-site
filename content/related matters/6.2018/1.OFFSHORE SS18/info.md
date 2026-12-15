@@ -9,7 +9,7 @@ Installation, dimensions variable
 Beach towel 83x143cm, double sided silkscreen
 Swimsuit, Slinky Matt Lycra
 Trunks, Lycra Soft Sheen
-E-shop
+E‑shop
 
 Exhibited: HKW (Berlin), Luma (Arles), Arter (Istanbul), C-MINE (Genk), Z33 (Hasselt)<span class="dc-hide-on-large"><br><br></span>
 
