@@ -8,6 +8,7 @@
     "hammerjs": "^2.0.8",
     "normalize-wheel": "^1.0.1",
     "pepjs": "^0.5.2",
+    "sass": "^1.109.0",
     "whatwg-fetch": "^3.0.0"
   },
   "devDependencies": {
@@ -28,7 +29,6 @@
     "jimp": "^0.22.10",
     "jsdom": "^16.3.0",
     "markdown-it": "^10.0.0",
-    "node-sass": "^8.0.0",
     "sharp": "^0.32.4",
     "svgo": "^1.3.2",
     "uglifyify": "^5.0.2",

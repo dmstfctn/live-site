@@ -2,7 +2,7 @@ const path = require('path');
 const fs = require('fs-extra');
 const Browserify = require('browserify');
 
-const NodeSass = require('node-sass');
+const NodeSass = require('sass');
 
 const buildToSubfolder = require('./Helpers.js').buildToSubfolder();
 const SvgOptimise = require('./SvgOptimise.js');
@@ -43,16 +43,16 @@ const sass = ( src, dist ) => {
 
   // ensure dist exists
   fs.mkdirSync( path.dirname(dist), {recursive: true} );
-  NodeSass.render({
-    file: src,
-    includePaths: [ buildTempDir ],
-    outputStyle: ( Config.minify ) ? 'compressed' : 'nested',
-    sourceComments: ( Config.minify ) ? false : true
-  }, ( err, result ) => {
-    if( err ){
-      throw new Error(err);
+  NodeSass.compileAsync( src, {
+    loadPaths: [ buildTempDir ],
+    style: ( Config.minify ) ? 'compressed' : 'expanded',
+     logger: {
+      warn: ( message ) => console.log( message )
     }
-    fs.writeFile( dist, result.css );
+  })
+  .then( result => fs.promises.writeFile( dist, result.css ) )
+  .catch( err => {
+    throw new Error( err );
   });
 }
 
