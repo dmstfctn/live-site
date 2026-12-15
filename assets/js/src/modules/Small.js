@@ -48,6 +48,9 @@ const Small = function( _loops ){
   this.orientation.sizeRoot();
 
   console.log( 'Small(): this.project.slideIndex = ',this.project.slideIndex  );
+
+
+  console.log('END SMALL SETUP: ', window.DCSMALL.pages.map(p=>p.year).join(', ') );
 };
 
 Small.prototype.setupData = function(){
@@ -56,7 +59,7 @@ Small.prototype.setupData = function(){
   this.homePath = this.data[0].url;
   this.homeIndex = 0;
   this.pageIndex = this.getPageIndexFor( pathname );
-  if( this.pageIndex !== 0 ){
+  if( this.pageIndex !== 0 && this.pageIndex !== -1 ){
     this.data.splice( this.pageIndex, 0, this.data.shift() );
     this.pageIndex = this.getPageIndexFor( pathname );
     this.homeIndex = this.pageIndex + 1;
