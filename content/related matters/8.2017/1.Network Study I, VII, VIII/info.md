@@ -1,10 +1,10 @@
 ---
 title: Network Study I, VII & VIII
-titleJustified: Network Study I, Ⅶ & Ⅷ
+titleJustified: Network Study I, VII & VIII
 description: "13:48:40, Canary Wharf, London"
 ---
 Network Study I, VII & VIII<span class="dc-hide-on-large"><br>2017</span>
-3-channel video
+3‑channel video
 30 minutes
 
 Exhibited: Fotomuseum (Winterthur)<span class="dc-hide-on-large"><br><br></span>
