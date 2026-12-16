@@ -2,6 +2,7 @@
 title: Big things coming
 titleJustified: Big things coming
 description: A live animation about an AI obsessed with language, working as a data labeller by day and a rapper by night
+smallImagesContained: true
 ---
 
 Big things coming<span class="dc-hide-on-large"><br>2026</span>

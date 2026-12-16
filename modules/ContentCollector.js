@@ -250,6 +250,7 @@ const readFolder = ( folderPath, cv ) => {
         },
         hoverImg: false,
         slideshows: {},
+        smallImagesContained: false,
         data: {},
         info: '',
         cv: { entries: relatedCv }
@@ -277,7 +278,10 @@ const readFolder = ( folderPath, cv ) => {
             projectData.title.justified = tokeniseString( fm.data.title );
           } else {
             projectData.title.justified = tokeniseString( name );
-          }            
+          }
+          if( fm.data.smallImagesContained ){
+            projectData.smallImagesContained = fm.data.smallImagesContained;
+          }
         } else if( item === 'hover.webp' || item === 'hover.jpg' || item === 'hover.jpeg' || item === 'hover.png' ){
           projectData.hoverImg = itemPath;
         } else if( fs.lstatSync( path.join(p,item) ).isDirectory() ){         
@@ -306,7 +310,7 @@ const readFolder = ( folderPath, cv ) => {
           projectData.slideshows[item] = {slides: slideshow};
         }             
       });
-      data.contents[year].contents[project] = projectData;
+      data.contents[year].contents[project] = projectData;      
     })
   });
 
