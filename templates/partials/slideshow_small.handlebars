@@ -1,7 +1,7 @@
-<ol class="dc-media--list{{#if imageContain}} dc-media__image__contain{{/if}}">
+<ol class="dc-media--list{{#if imageContain}} dc-media__image__contain{{/if}}"{{#if slideshowBg}}style="background-color: {{slideshowBg}}"{{/if}}>
   {{#each slideshow.slides}}  
     {{#dc_slidetype 'image' this}}
-      <li class="dc-media__image{{#if imageContain}} dc-media__image__contain{{/if}}">      
+      <li class="dc-media__image{{#if imageContain}} dc-media__image__contain{{/if}}"{{#if ../slideshowBg}}style="background-color: {{../slideshowBg}}"{{/if}}>      
         <figure>
           <picture>
             {{#if content.portrait.src}}

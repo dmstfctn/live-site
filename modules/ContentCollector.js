@@ -251,6 +251,7 @@ const readFolder = ( folderPath, cv ) => {
         hoverImg: false,
         slideshows: {},
         smallImagesContained: false,
+        smallSlideshowBg: false,
         data: {},
         info: '',
         cv: { entries: relatedCv }
@@ -281,6 +282,9 @@ const readFolder = ( folderPath, cv ) => {
           }
           if( fm.data.smallImagesContained ){
             projectData.smallImagesContained = fm.data.smallImagesContained;
+          }
+          if( fm.data.smallSlideshowBg ){
+            projectData.smallSlideshowBg = fm.data.smallSlideshowBg;
           }
         } else if( item === 'hover.webp' || item === 'hover.jpg' || item === 'hover.jpeg' || item === 'hover.png' ){
           projectData.hoverImg = itemPath;
