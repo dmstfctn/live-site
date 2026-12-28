@@ -244,6 +244,12 @@ Small.prototype.setupInteraction = function(){
   const maxScroll = $cvScroll.offsetHeight - this.cvScroller.$scrollable.offsetHeight;
   
   this.hammertime.on('pan', (e) => {
+    if( this.project.infoIsVisible() ){
+  const $info = this.$mainContent.querySelector('.dc-item--info');
+  $info.scrollTop -= e.deltaY - pDelta;
+  pDelta = e.deltaY;
+  return;
+} //these 6 lines are newly added to handle scroll on landscape when text is cut
     this.cvScroller.measure();    
     const deltaY = e.deltaY - pDelta;
     //console.log(  this.cvScroller.lineH , ' , ', deltaY, ' , ', Math.floor( deltaY / this.cvScroller.lineH ) * this.cvScroller.lineH );

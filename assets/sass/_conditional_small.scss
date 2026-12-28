@@ -872,3 +872,9 @@
     background-color: #000;
   }
 }
+
+@media (max-width: 900px){
+  .dc-item--info{
+    overflow-y: auto;
+  }
+}
