@@ -4,14 +4,14 @@ titleJustified: "GODMODE EPOCHS"
 description: Must. Complete. This Endless. Training!
 ---
 
-Godmode Epochs<span class="dc-hide-on-large"><br>2024</span>
+<span class="dc-italic-on-small">Godmode Epochs</span><span class="dc-hide-on-large"><br>2023</span>
 Multiplayer video game
 <span class="dc-hide-on-small"><a href="https://godmodeepochs.com/" target="_blank">Link to play</a></span>
 
 Music: Hero Image
 Supported by: The Alan Turing Institute, Serpentine
 Exhibited: WSA, New York City. Singapore Art Museum, Singapore.
-<span class="dc-hide-on-large"><br>
+<br>
 
 Godmode Epochs is a multiplayer AI training clicker game set in an infinite, simulated supermarket. Players race against time to train an AI to identify products. As players inevitably frustrate the AI, they must indulge in its memories ‑ historical examples of reward hacking and cheating by other AI agents ‑ in order to release frustration, obtain upgrades for the AI and complete the training.
 

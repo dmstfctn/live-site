@@ -4,13 +4,13 @@ titleJustified: "WALUIGI'S PURGATORY"
 description: Is this it? Is this me? Did I finally make it?
 ---
 
-Waluigi's Purgatory<span class="dc-hide-on-large"><br>2024</span>
+<span class="dc-italic-on-small">Waluigi's Purgatory</span><span class="dc-hide-on-large"><br>2024</span>
 Single‑channel, live interactive simulation (performed or screened)
 35 minutes
 
 Music: Evita Manji
 
-Performed and screened: FOLD, London. HQI, London. gnration, Braga. Mattatoio, Rome. San Barbaziano, Bologna. Academy for Theatre and Digitality, Dortmund. MEET, Milan. Bow Arts, London. HEVRE, Krakow.
+Performed and screened: FOLD, London. HQI, London. gnration, Braga. Mattatoio, Rome. San Barbaziano, Bologna. Academy for Theatre and Digitality, Dortmund. MEET, Milan. Bow Arts, London. HEVRE, Krakow.<span class="dc-hide-on-large"><br><br></span>
 
 Waluigi's Purgatory is an interactive live simulation featuring music by Evita Manji. The work is either performed or screened, and tells the story of an AI finding itself in a purgatory for AIs that cheated during their training, depicted as a theatre.
 
