@@ -212,16 +212,13 @@ Small.prototype.setupInteraction = function(){
     
     if( e.center.y >= window.innerHeight - TITLE_TOUCH_AREA_H ){
       this.project.toggleInfo();
-    } else {
-      let didHide = this.project.hideInfo();
-      if( !didHide ){
-        if(e.center.x >= window.innerWidth / 2){      
-          this.project.next();
-        } else {      
-          this.project.prev();
-        }
-      }
-    }
+   } else if( !this.project.infoIsVisible() ){
+  if(e.center.x >= window.innerWidth / 2){      
+    this.project.next();
+  } else {      
+    this.project.prev();
+  }
+}
     
     this.hideInteraction( 'forward' );
     this.hideInteraction( 'back' );
