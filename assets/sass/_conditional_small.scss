@@ -865,3 +865,10 @@
     text-shadow: none;
   }
 }
+
+@media (max-width: 900px) and (orientation: landscape){
+  .dc-media--list li.dc-media__embed,
+  .dc-media--list li.dc-media__video{
+    background-color: #000;
+  }
+}
