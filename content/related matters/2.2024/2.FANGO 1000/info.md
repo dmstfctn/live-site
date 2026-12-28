@@ -4,7 +4,7 @@ titleJustified: "FANGO 1000"
 description: Some tales last forever, others are buried in mud
 ---
 
-Fango 1000<span class="dc-hide-on-large"><br>2024</span>
+<span class="dc-italic-on-small">Fango 1000</span><span class="dc-hide-on-large"><br>2024</span>
 Multiplayer onchain video game
 <span class="dc-hide-on-small"><a href="https://fango1000.dmstfctn.net/" target="_blank">Link to play</a></span>
 

@@ -3,7 +3,7 @@ title: Interface Chaos
 description: There's no script, just an act.
 ---
 
-INTERFACE CHAOS<span class="dc-hide-on-large"><br>2019</span>
+<span class="dc-italic-on-small">INTERFACE CHAOS</span><span class="dc-hide-on-large"><br>2019</span>
 Full HD video
 27 minutes
 <span class="dc-hide-on-large"><br>Music: SKY H1<br></span>

@@ -3,7 +3,7 @@ title: DEMONS
 description: "#blackmonday #1987 #confirmationbias"
 ---
 
-DEMONS<span class="dc-hide-on-large"><br>2018</span>
+<span class="dc-italic-on-small">DEMONS</span><span class="dc-hide-on-large"><br>2018</span>
 AV performance
 22 minutes
 

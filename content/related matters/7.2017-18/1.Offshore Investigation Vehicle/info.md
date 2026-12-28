@@ -4,7 +4,7 @@ titleJustified: Offshore Investigation Vehicle
 description: A corporate structure to explore tax havens
 ---
 
-Offshore Investigation Vehicle<span class="dc-hide-on-large"><br>2017-18</span>
+<span class="dc-italic-on-small">Offshore Investigation Vehicle</span><span class="dc-hide-on-large"><br>2017-18</span>
 Installation, dimensions variable
 Hardcover book, legal documents, credit cards
 

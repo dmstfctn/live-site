@@ -4,7 +4,7 @@ titleJustified: ECHO FX
 description: 230616 2200, Nigel Farage concedes defeat
 ---
 
-ECHO FX<span class="dc-hide-on-large"><br>2019</span>
+<span class="dc-italic-on-small">ECHO FX</span><span class="dc-hide-on-large"><br>2019</span>
 2‑channel video (performable)
 19 minutes
 

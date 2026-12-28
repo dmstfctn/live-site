@@ -4,7 +4,7 @@ titleJustified: "GOD MODE (ep. 1)"
 description: Ahhh.......Another rendered supermarket...?
 ---
 
-GOD MODE (ep. 1)<span class="dc-hide-on-large"><br>2022</span>
+<span class="dc-italic-on-small">GOD MODE (ep. 1)</span><span class="dc-hide-on-large"><br>2022</span>
 Single‑channel, live interactive simulation (performed or screened)
 25 minutes
 

@@ -878,3 +878,9 @@
     overflow-y: auto;
   }
 }
+
+@media (max-width: 900px){
+  .dc-italic-on-small{
+    font-style: italic;
+  }
+}

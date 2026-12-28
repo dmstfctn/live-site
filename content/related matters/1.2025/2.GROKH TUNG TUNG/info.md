@@ -4,7 +4,7 @@ titleJustified: "GROKH TUNG TUNG"
 description: What about that time you ate your kids?
 ---
 
-Grokh Tung Tung<span class="dc-hide-on-large"><br>2025</span>
+<span class="dc-italic-on-small">Grokh Tung Tung</span><span class="dc-hide-on-large"><br>2025</span>
 4K video
 10 minutes
 

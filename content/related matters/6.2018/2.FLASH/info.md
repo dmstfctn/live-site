@@ -3,7 +3,7 @@ title: FLASH
 description: "#crashcore #algotrading #spoofing #may6"
 ---
 
-FLASH<span class="dc-hide-on-large"><br>2018</span>
+<span class="dc-italic-on-small">FLASH</span><span class="dc-hide-on-large"><br>2018</span>
 Sound performance
 24 minutes
 
