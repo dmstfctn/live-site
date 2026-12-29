@@ -24,15 +24,19 @@ const Large = function(){
   this.setupMenus();  
   this.initQuantisers(); 
   this.setupLander();
-/* load a work preview only when its title is hovered */
-document.addEventListener('mouseover', ( e ) => {
-  const $item = e.target.closest('.dc-work--item');
-  if( !$item ) return;
-  const $img = $item.querySelector('.dc-work--item--hoverimg');
-  if( $img && $img.getAttribute('src') !== $img.getAttribute('data-src') ){
+/* preload the work previews on desktop, once the page has loaded */
+const preloadPreviews = () => {
+  if( !window.matchMedia('(min-width: 901px)').matches ) return;
+  document.querySelectorAll('.dc-work--item--hoverimg').forEach( ($img) => {
     $img.src = $img.getAttribute('data-src');
-  }
-});
+  });
+};
+
+if( document.readyState === 'complete' ){
+  preloadPreviews();
+} else {
+  window.addEventListener('load', preloadPreviews, { once: true });
+}
   document.querySelectorAll( '.dc-list-hoverimg' )
     .forEach( ($hoverImg) => {            
       let hoverImg = new HoverImg( $hoverImg );
