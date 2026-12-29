@@ -12,6 +12,12 @@
                       {{content.portrait.src}} {{content.portrait.dimensions.width}}w"
               data-sizes="(min-width: 900px) 1px, 
                       100vw"
+              {{#if @first}}
+              srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw== 1w,
+                      {{content.portrait.src}} {{content.portrait.dimensions.width}}w"
+              sizes="(min-width: 900px) 1px, 
+                      100vw"
+              {{/if}}
             >
             {{/if}}
             {{#if content.landscape.src}}
@@ -22,10 +28,16 @@
                       {{content.landscape.src}} {{content.landscape.dimensions.width}}w"
               data-sizes="(min-width: 900px) 1px, 
                       100vw"
+              {{#if @first}}
+              srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw== 1w,
+                      {{content.landscape.src}} {{content.landscape.dimensions.width}}w"
+              sizes="(min-width: 900px) 1px, 
+                      100vw"
+              {{/if}}
             >
             {{/if}}
             <img 
-              data-src="{{content.portrait.src}}" 
+              data-src="{{content.portrait.src}}" {{#if @first}}fetchpriority="high"{{/if}} 
               alt="{{meta.alt}}"
               width="{{content.portrait.dimensions.width}}"
               height="{{content.portrait.dimensions.height}}"

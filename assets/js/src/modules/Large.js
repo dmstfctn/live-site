@@ -41,7 +41,9 @@ const Large = function(){
 Large.prototype.setupLander = function(){
   this.$landerImgs = document.querySelectorAll( '.dc-lander--img-container');
   this.$landerImageWrap = document.querySelector('.dc-lander--images');
-  this.landerIndex = Math.floor( Math.random() * this.$landerImgs.length );
+  this.landerIndex = ( typeof window.DC_LANDER_INDEX === 'number' )
+    ? window.DC_LANDER_INDEX
+    : Math.floor( Math.random() * this.$landerImgs.length );
   this.showLanderImageByIndex( this.landerIndex );
   
   //  this.$landerImageWrap.addEventListener('click', () => {
@@ -68,9 +70,29 @@ Large.prototype.showLanderImageByIndex = function( index ){
     this.landerIndex = index;
     this.hideLanderImages()
     this.$landerImgs[ this.landerIndex ].classList.add('visible');
+    this.loadLanderImages( this.landerIndex );
     return true;
   }  
   return false;
+}
+
+/* load the visible image, then the one after it */
+Large.prototype.loadLanderImages = function( index ){
+  if( !window.matchMedia('(min-width: 901px)').matches ) return;
+  const load = ( i ) => {
+    const $img = this.$landerImgs[ i ].querySelector('img');
+    if( $img.getAttribute('src') !== $img.getAttribute('data-src') ){
+      $img.src = $img.getAttribute('data-src');
+    }
+    return $img;
+  };
+  const next = ( index + 1 ) % this.$landerImgs.length;
+  const $current = load( index );
+  if( $current.complete ){
+    load( next );
+  } else {
+    $current.addEventListener('load', () => load( next ), { once: true });
+  }
 }
 
 Large.prototype.showNextLanderImage = function(){

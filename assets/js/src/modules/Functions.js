@@ -41,6 +41,7 @@ const Functions = {
     const $picture = $slide.querySelector('picture');
     const $top = ($picture) ? $picture : $img;
     const type = ($picture) ? 'picture' : 'img';
+    if( $img && $img.hasAttribute('fetchpriority') ) return;
     if( $top && !$top.classList.contains('loaded') && !$top.classList.contains('placeholder-loaded') ){
       if( type === 'img' ){
         $top.addEventListener('load', () => {
@@ -82,6 +83,10 @@ const Functions = {
           $source.setAttribute('sizes', $source.getAttribute('data-sizes') );
         });
       }
+    }
+    /* the first slide may already have loaded from the HTML */
+    if( $img.hasAttribute('fetchpriority') && $img.complete && $img.naturalWidth > 1 ){
+      $top.classList.add('loaded');
     }
   },
   loadSlideImages: function( $slides, _delay ){

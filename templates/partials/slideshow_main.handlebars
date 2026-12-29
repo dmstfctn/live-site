@@ -14,6 +14,12 @@
                         {{content.main.src}} 3000w"
             data-sizes="(max-width: 900px) 1px,
                         100vw"
+            srcset="data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw== 1w,
+                        {{content.main.halfSrc}} 2100w,
+                        {{content.main.src}} 3000w"
+            sizes="(max-width: 900px) 1px,
+                        100vw"
+            fetchpriority="high"
             {{#if meta.size}}
             style="height: {{meta.size}}"
             {{/if}}  
