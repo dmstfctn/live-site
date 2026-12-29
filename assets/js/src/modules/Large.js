@@ -24,7 +24,15 @@ const Large = function(){
   this.setupMenus();  
   this.initQuantisers(); 
   this.setupLander();
-
+/* load a work preview only when its title is hovered */
+document.addEventListener('mouseover', ( e ) => {
+  const $item = e.target.closest('.dc-work--item');
+  if( !$item ) return;
+  const $img = $item.querySelector('.dc-work--item--hoverimg');
+  if( $img && $img.getAttribute('src') !== $img.getAttribute('data-src') ){
+    $img.src = $img.getAttribute('data-src');
+  }
+});
   document.querySelectorAll( '.dc-list-hoverimg' )
     .forEach( ($hoverImg) => {            
       let hoverImg = new HoverImg( $hoverImg );
